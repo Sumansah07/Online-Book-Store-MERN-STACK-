@@ -1,0 +1,73 @@
+[
+    {
+      "name": "The Great Gatsby",
+      "price": 10.99,
+      "category": "Paid",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "The Great Gatsby"
+    },
+    {
+      "name": "To Kill a Mockingbird",
+      "price": 7.99,
+      "category": "Paid",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "To Kill a Mockingbird"
+    },
+    {
+      "name": "1984",
+      "price": 8.99,
+      "category": "Paid",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "1984"
+    },
+    {
+      "name": "The Catcher in the Rye",
+      "price": 6.99,
+      "category": "Paid",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "The Catcher in the Rye"
+    },
+    {
+      "name": "Moby Dick",
+      "price": 11.99,
+      "category": "Paid",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "Moby Dick"
+    },
+    {
+      "name": "Pride and Prejudice",
+      "price": 9.49,
+      "category": "Paid",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "Pride and Prejudice"
+    },
+    {
+      "name": "The Hobbit",
+      "price": 12.99,
+      "category": "Free",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "The Hobbit"
+    },
+    {
+      "name": "The Lord of the Rings",
+      "price": 25.99,
+      "category": "Free",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "The Lord of the Rings"
+    },
+    {
+      "name": "War and Peace",
+      "price": 14.99,
+      "category": "Free",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "War and Peace"
+    },
+    {
+      "name": "The Alchemist",
+      "price": 8.49,
+      "category": "Free",
+      "image": "https://th.bing.com/th/id/OIP.GPFEY6kfgxbsja6gmrW6rwHaE7?w=285&h=191&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+      "title": "The Alchemist"
+    }
+  ]
+  
